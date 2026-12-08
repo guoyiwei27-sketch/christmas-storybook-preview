@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: christmas-storybook-preview
+    runtime: static
+    buildCommand: echo "Static files ready"
+    staticPublishPath: .
+    autoDeployTrigger: commit
+    headers:
+      - path: /index.html
+        name: Cache-Control
+        value: no-cache
